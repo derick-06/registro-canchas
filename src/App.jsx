@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { validarReserva, ordenarReservas } from "./reservas.js";
 
-const CANCHAS = ["Fútbol 5", "Básquet", "Pádel", "Tenis","Voley","Ecuavoley"];
+const CANCHAS = ["Fútbol 5", "Básquet", "Pádel", "Tenis","Voley"];
 const HORAS = Array.from({ length: 14 }, (_, i) => `${String(i + 8).padStart(2, "0")}:00`);
 
 function hoy() {
